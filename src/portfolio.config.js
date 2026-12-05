@@ -308,6 +308,20 @@ const portfolioConfig = {
       image: require('./Images/Badges/Leetcode 50 Day Badge 2025.gif'),
     },
     {
+      id: "aws-certified-cloud-practitioner",
+      title: "AWS Certified Cloud Practitioner",
+      issuer: "Amazon Web Services",
+      image: require('./Images/Badges/aws-certified-cloud-practitioner.png'),
+      link: "https://aws.amazon.com/verification",
+    },
+    {
+      id: "meta-full-stack-engineer",
+      title: "Meta Full-Stack Engineer",
+      issuer: "Meta • Coursera",
+      image: require('./Images/Badges/meta-full-stack-software-engineer.png'),
+      link: "https://www.credly.com/go/5uZdfnui",
+    },
+    {
       id: "aws-cloud-foundations",
       title: "AWS Cloud Foundations",
       issuer: "AWS Academy",
@@ -496,6 +510,8 @@ const portfolioConfig = {
 
   /* ── Certification slides (ImageSlider) ──────────────── */
   certSlides: [
+    { url: require('./Images/certifications/img23.jpg') },
+    { url: require('./Images/certifications/img24.jpg') },
     { url: require('./Images/certifications/img1.jpg') },
     { url: require('./Images/certifications/img2.jpg') },
     { url: require('./Images/certifications/img3.jpg') },
