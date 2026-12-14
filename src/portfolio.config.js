@@ -293,7 +293,7 @@ const portfolioConfig = {
       id: "leetcode-500",
       title: "LeetCode 500 Days",
       issuer: "LeetCode",
-      image: require('./Images/Badges/Leetcode 500 Days Badge.png'),
+      image: require('./Images/Badges/500Days_Badge_Leetcode.gif'),
       link: "https://leetcode.com/u/7ICNbRHRSu/",
     },
     {
