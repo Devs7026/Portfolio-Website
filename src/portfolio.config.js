@@ -290,6 +290,39 @@ const portfolioConfig = {
    */
   badges: [
     {
+      id: "aws-certified-cloud-practitioner",
+      title: "AWS Certified Cloud Practitioner",
+      issuer: "Amazon Web Services",
+      image: require('./Images/Badges/aws-certified-cloud-practitioner.png'),
+      link: "https://aws.amazon.com/verification",
+    },
+    {
+      id: "meta-full-stack-engineer",
+      title: "Meta Full-Stack Engineer",
+      issuer: "Meta • Coursera",
+      image: require('./Images/Badges/meta-full-stack-software-engineer.png'),
+      link: "https://www.credly.com/go/5uZdfnui",
+    },
+    {
+      id: "aws-data-engineering",
+      title: "AWS Data Engineering",
+      issuer: "AWS Academy",
+      image: require('./Images/Badges/aws-academy-graduate-data-engineering-training-badg.png'),
+    },
+    {
+      id: "cisco-ccna-networks",
+      title: "CCNA: Intro to Networks",
+      issuer: "Cisco Networking Academy",
+      image: require('./Images/Badges/ccna-introduction-to-networks.png'),
+    },
+    {
+      id: "leetcode-annual-badge-2026",
+      title: "LeetCode Annual Badge 2026 ",
+      issuer: "LeetCode",
+      image: require('./Images/Badges/Annual Badge 2026.gif'),
+      link: "https://leetcode.com/u/7ICNbRHRSu/",
+    },
+    {
       id: "leetcode-500",
       title: "LeetCode 500 Days",
       issuer: "LeetCode",
@@ -313,38 +346,6 @@ const portfolioConfig = {
       title: "LeetCode 50 Days 2025",
       issuer: "LeetCode",
       image: require('./Images/Badges/Leetcode 50 Day Badge 2025.gif'),
-    },
-    {
-      id: "aws-certified-cloud-practitioner",
-      title: "AWS Certified Cloud Practitioner",
-      issuer: "Amazon Web Services",
-      image: require('./Images/Badges/aws-certified-cloud-practitioner.png'),
-      link: "https://aws.amazon.com/verification",
-    },
-    {
-      id: "meta-full-stack-engineer",
-      title: "Meta Full-Stack Engineer",
-      issuer: "Meta • Coursera",
-      image: require('./Images/Badges/meta-full-stack-software-engineer.png'),
-      link: "https://www.credly.com/go/5uZdfnui",
-    },
-    {
-      id: "aws-cloud-foundations",
-      title: "AWS Cloud Foundations",
-      issuer: "AWS Academy",
-      image: require('./Images/Badges/aws-academy-graduate-cloud-foundations-training-bad.png'),
-    },
-    {
-      id: "aws-data-engineering",
-      title: "AWS Data Engineering",
-      issuer: "AWS Academy",
-      image: require('./Images/Badges/aws-academy-graduate-data-engineering-training-badg.png'),
-    },
-    {
-      id: "cisco-ccna-networks",
-      title: "CCNA: Intro to Networks",
-      issuer: "Cisco Networking Academy",
-      image: require('./Images/Badges/ccna-introduction-to-networks.png'),
     },
     {
       id: "cisco-champions-league",
